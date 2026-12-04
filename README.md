@@ -22,9 +22,9 @@ cp config.example.json config.json
 python run_cca.py config.json
 ```
 
-## Study-matched analytic choices
+## Analytic choices
 
-This configuration reflects the study workflow: brain features were adjusted for age while behavioral factor scores were not. Behavior scores receive an inverse-normal rank transform. Both sets are standardized. Two brain PCs are retained while the five behavioral factor scores enter without further PCA; ridge penalties are selected from `{0, .01, .03, .1}` using 100 repeated random 80/20 splits; LV1 is tested against 5,000 row permutations; and leave-one-participant-out refits are saved as a stability diagnostic.
+Brain features were adjusted for age while behavioral factor scores were not. Behavior scores receive an inverse-normal rank transform. Both sets are standardized. Two brain PCs are retained while the five behavioral factor scores enter without further PCA; ridge penalties are selected from `{0, .01, .03, .1}` using 100 repeated random 80/20 splits; LV1 is tested against 5,000 row permutations; and leave-one-participant-out refits are saved as a stability diagnostic.
 
 You may wish to edit these settings when applying the method to a different study design. 
 
