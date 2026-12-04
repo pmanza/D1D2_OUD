@@ -1,6 +1,6 @@
-# Reproducible regularized CCA example
+# Regularized CCA 
 
-This code documents the canonical correlation analysis (CCA) workflow used in the study. It includes covariate adjustment, rank-based normalization, dimensionality reduction, ridge-penalty selection by repeated holdout validation, permutation inference, loadings, and leave-one-out stability.
+This code documents the canonical correlation analysis (CCA) used in the study. It includes covariate adjustment, rank-based normalization, dimensionality reduction, ridge-penalty selection by repeated holdout validation, permutation inference, loadings, and leave-one-out stability.
 
 ## Inputs
 
