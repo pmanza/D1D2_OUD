@@ -1,0 +1,23 @@
+{
+  "subject_id_column": "subject_id",
+  "brain_features_csv": "/path/to/brain_features.csv",
+  "behavior_features_csv": "/path/to/behavior_factor_scores.csv",
+  "covariates_csv": "/path/to/covariates.csv",
+  "output_directory": "/path/to/cca_outputs",
+  "brain_feature_columns": null,
+  "behavior_feature_columns": null,
+  "covariate_columns": ["age"],
+  "exclude_subject_ids": [],
+  "residualize_brain": true,
+  "residualize_behavior": false,
+  "rank_gaussianize_behavior": true,
+  "pca_outlier_detection": {"enabled": true, "robust_z_threshold": 3.0},
+  "brain_pca": {"enabled": true, "n_components": 2},
+  "behavior_pca": {"enabled": false, "n_components": null},
+  "ridge_alpha_x": [0.0, 0.01, 0.03, 0.1],
+  "ridge_alpha_y": [0.0, 0.01, 0.03, 0.1],
+  "cross_validation": {"repeats": 100, "test_fraction": 0.2},
+  "permutations": 5000,
+  "run_jackknife": true,
+  "random_seed": 2025
+}
